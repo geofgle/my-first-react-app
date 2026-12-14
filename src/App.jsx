@@ -1,3 +1,4 @@
+import Clock from "./Clock.jsx";
 import Greeting from "./Greeting.jsx";
 import FavoriteFood from "./FavoriteFood.jsx";
 import { Chess, Coding, Running } from "./Hobbies.jsx";
@@ -10,6 +11,7 @@ function App() {
   return (
     <>
       <h1>Hello, World</h1>
+      <Clock />
       <Greeting />
       <FavoriteFood />
       <section>
